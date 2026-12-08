@@ -67,6 +67,8 @@ Requires [Spicetify](https://spicetify.app) and the [Marketplace](https://github
 3. Paste the contents of the snippet's `.css` file.
 4. Give it a name and click **Save CSS**.
 
+To undo, turn the snippet off or delete it in the **Installed** tab.
+
 ## Combos
 
 | Look | Snippets |
