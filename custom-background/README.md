@@ -36,7 +36,7 @@ The whole window. The image covers everything, centered, without repeating.
 3. Paste the contents of [`custom-background.css`](custom-background.css), with your link or color.
 4. Give it a name and click **Save CSS**.
 
-To change the image later, edit the snippet in the **Installed** tab.
+To change the image later, edit the snippet in the **Installed** tab. To undo, turn it off or delete it there.
 </details>
 
 ---
